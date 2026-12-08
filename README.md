@@ -59,4 +59,4 @@ Idea-express 采用多级智能体架构：
 
 ## 开源许可
 
-待定（将在首次公开发布前确定并补充 LICENSE）。
+[MIT](LICENSE) © 2026 lYI-Dirt
