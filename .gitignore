@@ -1,0 +1,13 @@
+# 项目记忆库（独立 git 仓库，不随主仓库发布）
+.memory/
+
+# 常见运行时产物（技术栈确定后按需增补）
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.log
+.DS_Store
+Thumbs.db
